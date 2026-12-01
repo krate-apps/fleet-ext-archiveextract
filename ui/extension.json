@@ -1,45 +1,45 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.archiveextract",
   "pages": [
     {
       "id": "archiveextract",
-      "title": "Archive Extract",
+      "title": "pages.archiveextract.title",
       "route": "/ext/org.fleet.archiveextract/archiveextract"
     }
   ],
   "actions": [
     {
       "id": "run-unpack",
-      "label": "Archive Extract archive",
+      "label": "actions.run-unpack.label",
       "target": "global"
     }
   ],
   "panels": [
     {
       "id": "unpack-settings",
-      "title": "Archive Extract",
+      "title": "panels.unpack-settings.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "unpack-run",
-      "title": "Extract .zip / .rar",
+      "title": "forms.unpack-run.title",
       "fields": [
         {
           "name": "archive",
-          "label": "Archive path (under download roots)",
+          "label": "forms.unpack-run.fields.archive.label",
           "kind": "text",
           "required": true
         },
         {
           "name": "dest",
-          "label": "Destination directory (optional)",
+          "label": "forms.unpack-run.fields.dest.label",
           "kind": "text"
         }
       ],
-      "description": "Adjust Extract .zip / .rar — essentials first, extras under More options."
+      "description": "forms.unpack-run.description"
     }
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "actions.run-unpack.label": "Extraction d’archives archive",
+  "forms.unpack-run.description": "Adjust Extract .zip / .rar — essentials first, extras under Plus d’options.",
+  "forms.unpack-run.fields.archive.label": "Archive chemin (under téléchargement roots)",
+  "forms.unpack-run.fields.dest.label": "Destination directory (optionnel)",
+  "forms.unpack-run.title": "Extraire .zip / .rar",
+  "pages.archiveextract.title": "Extraction d’archives",
+  "panels.unpack-settings.title": "Extraction d’archives"
+}
